@@ -30,6 +30,23 @@ class AuthenticationTest extends TestCase
         $response->assertRedirect(route('dashboard', absolute: false));
     }
 
+    public function test_demo_admin_can_authenticate_with_username(): void
+    {
+        User::factory()->create([
+            'name' => 'Admin',
+            'email' => 'admin@shoemaster.com',
+            'password' => 'admin123',
+        ]);
+
+        $response = $this->post('/login', [
+            'email' => 'admin',
+            'password' => 'admin123',
+        ]);
+
+        $this->assertAuthenticated();
+        $response->assertRedirect(route('dashboard', absolute: false));
+    }
+
     public function test_users_can_not_authenticate_with_invalid_password(): void
     {
         $user = User::factory()->create();

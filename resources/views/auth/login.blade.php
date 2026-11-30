@@ -30,9 +30,9 @@
                     @csrf
 
                     <div>
-                        <label for="email">Email</label>
-                        <input id="email" name="email" type="email" class="input-auth" value="{{ old('email') }}"
-                               required autofocus placeholder="admin@shoemaster.com">
+                        <label for="email">Email atau username</label>
+                        <input id="email" name="email" type="text" class="input-auth" value="{{ old('email') }}"
+                               required autofocus autocomplete="username" placeholder="admin">
                     </div>
 
                     <div>

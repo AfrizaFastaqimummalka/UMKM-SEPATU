@@ -14,11 +14,11 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // Admin / Kasir default
-        User::firstOrCreate(
+        User::updateOrCreate(
             ['email' => 'admin@shoemaster.com'],
             [
-                'name'     => 'Admin ShoeMaster',
-                'password' => Hash::make('password'),
+                'name'     => 'Admin',
+                'password' => Hash::make('admin123'),
             ]
         );
 

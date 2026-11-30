@@ -35,7 +35,7 @@ php artisan serve
 
 Buka `http://127.0.0.1:8000`, lalu masuk menggunakan akun demo:
 
-- Email: `admin@shoemaster.com`
-- Password: `password`
+- Username: `admin`
+- Password: `admin123`
 
-Akun tersebut hanya untuk pengembangan lokal. Ganti kata sandi atau hapus akun demo sebelum aplikasi digunakan di lingkungan produksi.
+Akun demo tersebut hanya untuk pengembangan lokal. Ganti kata sandi atau hapus akun sebelum aplikasi digunakan di lingkungan produksi.
